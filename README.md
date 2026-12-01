@@ -16,7 +16,7 @@
 ### 🧪 What I'm up to
 
 - 🖼️ **PaperWall**: a wallpaper manager for Windows, built with Tauri
-- 🎮 **Not My Fault**: a short first-person narrative 3D game in pure Three.js
+- 🎮 **NotMyFault**: a short first-person narrative 3D game in pure Three.js
 - 🎧 **UnderSound**: an educational audio app (live spectrum, EQ, explanations of what you hear)
 - 🌐 Tinkering with my personal site
 

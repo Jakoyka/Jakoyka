@@ -13,14 +13,14 @@
 
 ---
 
-### 🧪 What I'm up to
+### What I'm up to
 
-- 🖼️ **PaperWall**: a wallpaper manager for Windows, built with Tauri
-- 🎮 **NotMyFault**: a short first-person narrative 3D game in pure Three.js
+- 📦 **PaperWall**: a wallpaper manager for Windows, built with Tauri
+- 🌀 **NotMyFault**: a short first-person narrative 3D game in pure Three.js
 - 🎧 **UnderSound**: an educational audio app (live spectrum, EQ, explanations of what you hear)
 - 🌐 Tinkering with my personal site
 
-### 🛠️ Tools I use
+### Tools I use
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,threejs,tauri,figma" />

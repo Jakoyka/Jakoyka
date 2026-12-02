@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jakoyka.com"><img src="https://img.shields.io/badge/website-jakoyka.com-A78BFA?style=for-the-badge" /></a>
+  <a href="https://jakoyka.com"><img src="https://img.shields.io/badge/website-jakoyka.com-6D28D9?style=for-the-badge" /></a>
   <img src="https://komarev.com/ghpvc/?username=jakoyka&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
 
